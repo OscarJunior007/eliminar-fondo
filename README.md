@@ -12,7 +12,7 @@ It ships with a Tkinter desktop app (UI in Spanish) and two command-line scripts
 
 ## Privacy
 
-This tool was built for photos of minors. That is why:
+This tool was built for photos laboratories. That is why:
 
 - Processing is 100% local.
 - No face restoration models (GFPGAN, CodeFormer...) are used, because they change identity.
