@@ -12,7 +12,7 @@ Incluye una aplicación de escritorio en Tkinter (interfaz en español) y dos sc
 
 ## Privacidad
 
-Esta herramienta se creó para fotos de menores de edad. Por eso:
+Esta herramienta se creó para laboratorios fotograficos que reciben todo tipo de fotos. Por eso:
 
 - El procesamiento es 100 % local.
 - No se usan modelos de restauración de rostros (GFPGAN, CodeFormer...), porque cambian la identidad.
