@@ -1,0 +1,13 @@
+# Install torch first for your GPU (ROCm, CUDA or CPU build), then:
+numpy
+opencv-python
+pillow
+pillow-avif-plugin
+safetensors
+spandrel
+spandrel-extra-arches
+transformers
+huggingface_hub
+pymatting
+tkinterdnd2
+pyinstaller

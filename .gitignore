@@ -1,0 +1,11 @@
+# Whitelist: ignore everything, then allow only source and docs.
+# Photos may contain minors: no image of any kind is ever committed.
+*
+!.gitignore
+!README.md
+!README.es.md
+!requirements.txt
+!gui.py
+!remove_bg.py
+!restore.py
+!scratch_unet.py
